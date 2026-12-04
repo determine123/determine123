@@ -64,9 +64,7 @@ I'm a builder working at the intersection of **AI systems, agents, and developer
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=determine123&theme=github_dark" alt="Most committed languages" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=determine123&theme=transparent&hide_border=true" alt="GitHub streak" />
-</div>
+**1002 contributions in the last year** (December 4, 2026, authenticated GitHub count including private activity). [View the live contribution graph](https://github.com/determine123#contributions).
 
 <div align="center">
   <picture>
