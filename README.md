@@ -7,6 +7,7 @@
 I build reliable AI systems with observable reasoning, traceable evidence, and eval-driven iteration.
 
 [![Website](https://img.shields.io/badge/Website-determine123.github.io-0f766e?style=flat-square&logo=githubpages&logoColor=white)](https://determine123.github.io/determine.github.io/)
+[![GitHub Profile Dashboard](https://img.shields.io/badge/Profile-Dashboard-0969da?style=flat-square&logo=github&logoColor=white)](https://determine123.github.io/determine.github.io/github.html)
 [![Email](https://img.shields.io/badge/Email-determine%40sjtu.edu.cn-DC2626?style=flat-square&logo=gmail&logoColor=white)](mailto:determine@sjtu.edu.cn)
 [![Bilibili](https://img.shields.io/badge/Bilibili-space-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/1553355526)
 [![GitHub followers](https://img.shields.io/github/followers/determine123?style=flat-square&logo=github&label=Followers)](https://github.com/determine123?tab=followers)
