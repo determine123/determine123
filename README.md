@@ -10,7 +10,7 @@ I build reliable AI systems with observable reasoning, traceable evidence, and e
 [![GitHub Profile Dashboard](https://img.shields.io/badge/Profile-Dashboard-0969da?style=flat-square&logo=github&logoColor=white)](https://determine123.github.io/determine.github.io/github.html)
 [![Email](https://img.shields.io/badge/Email-determine%40sjtu.edu.cn-DC2626?style=flat-square&logo=gmail&logoColor=white)](mailto:determine@sjtu.edu.cn)
 [![Bilibili](https://img.shields.io/badge/Bilibili-space-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/1553355526)
-[![GitHub followers](https://img.shields.io/github/followers/determine123?style=flat-square&logo=github&label=Followers)](https://github.com/determine123?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/determine123?style=flat-square&logo=github&label=Followers)](https://determine123.github.io/determine.github.io/github.html)
 ![Profile views](https://komarev.com/ghpvc/?username=determine123&label=Profile%20views&color=0e75b6&style=flat-square)
 
 </div>
@@ -65,7 +65,7 @@ I'm a builder working at the intersection of **AI systems, agents, and developer
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=determine123&theme=github_dark" alt="Most committed languages" />
 </div>
 
-**1002 contributions in the last year** (December 4, 2026, authenticated GitHub count including private activity). [View the live contribution graph](https://github.com/determine123#contributions).
+**1002 contributions in the last year** (December 4, 2026, authenticated GitHub count including private activity). [View the GitHub profile dashboard](https://determine123.github.io/determine.github.io/github.html).
 
 <div align="center">
   <picture>
